@@ -103,6 +103,11 @@ Hence, the distribution of the number of occurrences was calculated:
 | 4 | 2 |
 | **Total** | **1,606** |
 
-However, a `posting_id` appearing multiple times does not necessarily mean the entire record is duplicated. A preliminary inspection revealed that records sharing the same `posting_id` may differ in attributes such as `posted_month` and `job_title`. No records were removed during this stage.
+However, a `posting_id` appearing multiple times does not necessarily mean the entire record is duplicated. A preliminary inspection revealed that records sharing the same `posting_id` may differ in attributes such as `posted_month` and `job_title`. Differences in attributes within rows with the same posting_id are posted below:
+<img width="1714" height="81" alt="image" src="https://github.com/user-attachments/assets/dab47ea0-8d13-48a5-8743-5f0783db6c69" />
+<img width="1716" height="76" alt="image" src="https://github.com/user-attachments/assets/5f466088-0174-4e74-8cee-c0464cfd6bf9" />
+
+
+No records were removed during this stage.
 
   5. Data Quality Analysis
