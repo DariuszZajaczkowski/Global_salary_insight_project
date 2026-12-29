@@ -111,3 +111,26 @@ However, a `posting_id` appearing multiple times does not necessarily mean the e
 No records were removed during this stage.
 
   5. Data Quality Analysis
+
+The salary validation process focused on assessing the logical consistency of minimum, midpoint, and maximum salary values, as well as identifying any non-positive salary values (less than or equal to zero). 
+
+The following conditions were verified:
+
+- `salary_min_usd` <= `salary_mid_usd`
+- `salary_mid_usd` <= `salary_max_usd`
+
+**Validation Results:**
+
+| Validation Metric | Number of Records |
+|---|---:|
+| Total Records | 100,060 |
+| Minimum Salary Greater Than Midpoint | 0 |
+| Midpoint Salary Greater Than Maximum | 0 |
+| Salary (min,mid,max) equal to or less than 0 | 0 |
+
+<img width="764" height="363" alt="image" src="https://github.com/user-attachments/assets/eaedbb8e-9edc-42f0-833e-99b53eea24e5" />
+
+
+
+
+
